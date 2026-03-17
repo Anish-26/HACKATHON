@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+google-genai
+python-dotenv
+python-multipart
+chardet
